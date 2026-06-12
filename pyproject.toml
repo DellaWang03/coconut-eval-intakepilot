@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "intakepilot"
+version = "0.2.0"
+description = "Tkinter desktop tool for planning and executing client file archival."
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+intakepilot = "intakepilot.__main__:main"
+
+[project.gui-scripts]
+intakepilot-gui = "intakepilot.gui:run"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
